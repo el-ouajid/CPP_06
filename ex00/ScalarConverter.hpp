@@ -6,7 +6,7 @@
 /*   By: mel-ouaj <mel-ouaj@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/02 11:37:06 by mel-ouaj          #+#    #+#             */
-/*   Updated: 2026/02/04 10:39:04 by mel-ouaj         ###   ########.fr       */
+/*   Updated: 2026/02/11 12:46:11 by mel-ouaj         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,9 @@
 #include <iostream>
 #include <cctype>
 #include <climits>
+#include <limits>
+#include <iomanip>
+#include <sstream>
 
 class ScalarConverter
 {
@@ -24,11 +27,11 @@ class ScalarConverter
 		~ScalarConverter();
 		ScalarConverter(const ScalarConverter& cpy);
 		ScalarConverter operator=(const ScalarConverter& cpy);
-		bool isChar(std::string& input);
-		bool isInt(std::string& input);
-		bool isFloat(std::string& input);
-		bool isDouble(std::string& input);
-		bool isLiteral(std::string& input);
+		static void printChar(double value);
+		static void printInt(double value);
+		static void printFloat(double value);
+		static void printDouble(double value);
+		static bool isCharLiteral(std::string& input);
 	public :
 		static void convert(std::string& input);
 };
