@@ -6,7 +6,7 @@
 /*   By: mel-ouaj <mel-ouaj@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/02 11:46:10 by mel-ouaj          #+#    #+#             */
-/*   Updated: 2026/02/11 14:00:26 by mel-ouaj         ###   ########.fr       */
+/*   Updated: 2026/02/12 14:53:01 by mel-ouaj         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,16 @@
 
 ScalarConverter::ScalarConverter(){}
 
-ScalarConverter::ScalarConverter(const ScalarConverter& cpy){}
+ScalarConverter::ScalarConverter(const ScalarConverter& cpy)
+{
+	(void)cpy;
+}
 
-ScalarConverter ScalarConverter::operator=(const ScalarConverter& cpy){ return (*this); }
+ScalarConverter& ScalarConverter::operator=(const ScalarConverter& cpy)
+{
+	(void)cpy; 
+	return (*this); 
+}
 
 ScalarConverter::~ScalarConverter(){}
 
@@ -24,6 +31,8 @@ bool ScalarConverter::isCharLiteral(std::string& input)
 {
 	if (input.length() == 3 && input[0] == '\'' && input[2] == '\'')
 		return (true);
+	// if (input.length() == 1)
+	// 	return (true);
 	return (false);
 }
 
@@ -148,9 +157,11 @@ void ScalarConverter::convert(std::string& input)
 	}
 	else
 	{
-		if (input.back() == 'f')
-			std::string tmp = input.substr(0, input.length() - 1);
-		std::string tmp = input;
+		std::string tmp;
+		if (input[input.size() - 1] == 'f')
+			tmp = input.substr(0, input.length() - 1);
+		else
+			tmp = input;
 		std::stringstream ss(tmp);
 		ss >> value;
 		if (ss.fail() || !ss.eof())

@@ -6,7 +6,7 @@
 /*   By: mel-ouaj <mel-ouaj@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/02 11:37:06 by mel-ouaj          #+#    #+#             */
-/*   Updated: 2026/02/11 12:46:11 by mel-ouaj         ###   ########.fr       */
+/*   Updated: 2026/02/12 14:52:47 by mel-ouaj         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ class ScalarConverter
 		ScalarConverter();
 		~ScalarConverter();
 		ScalarConverter(const ScalarConverter& cpy);
-		ScalarConverter operator=(const ScalarConverter& cpy);
+		ScalarConverter& operator=(const ScalarConverter& cpy);
 		static void printChar(double value);
 		static void printInt(double value);
 		static void printFloat(double value);
