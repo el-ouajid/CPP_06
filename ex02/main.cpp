@@ -6,7 +6,7 @@
 /*   By: mel-ouaj <mel-ouaj@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/13 10:38:49 by mel-ouaj          #+#    #+#             */
-/*   Updated: 2026/02/13 17:20:34 by mel-ouaj         ###   ########.fr       */
+/*   Updated: 2026/02/14 12:40:22 by mel-ouaj         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,8 @@
 
 int main()
 {
-    
+    srand(time(NULL));
+    Base *p = generate();
+    Base &c = *p;
+    identify(c);
 }

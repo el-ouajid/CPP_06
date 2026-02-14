@@ -6,7 +6,7 @@
 /*   By: mel-ouaj <mel-ouaj@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/13 10:38:52 by mel-ouaj          #+#    #+#             */
-/*   Updated: 2026/02/13 18:08:31 by mel-ouaj         ###   ########.fr       */
+/*   Updated: 2026/02/14 10:43:56 by mel-ouaj         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 #define BASE_HPP
 
 #include <iostream>
+#include <cstdlib>
+#include <ctime>
 
 class Base
 {
