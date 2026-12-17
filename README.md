@@ -1,5 +1,7 @@
 # C++ Module 06 · C++ casts
 
+[C++ coursework index](https://github.com/el-ouajid/42-cursus#c98-coursework) · [Previous module (CPP_04)](https://github.com/el-ouajid/CPP_04) · [Next module (CPP_07)](https://github.com/el-ouajid/CPP_07)
+
 Scalar conversion, pointer serialization, and runtime type identification. Coursework from the 42 Network, built with the C++98 standard.
 
 | Exercise | Focus | Executable |
